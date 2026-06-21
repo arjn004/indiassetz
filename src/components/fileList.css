@@ -1,0 +1,72 @@
+.file-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.875rem;
+}
+
+.file-list__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.file-list__stats {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  flex-wrap: wrap;
+}
+
+.file-list__stat {
+  font-weight: 600;
+}
+.file-list__stat--active {
+  color: var(--accent);
+}
+.file-list__stat--success {
+  color: var(--success);
+}
+.file-list__stat--error {
+  color: var(--danger);
+}
+
+.file-list__clear {
+  border: none;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0.25rem 0.5rem;
+  border-radius: 8px;
+  transition: color 0.15s ease, background 0.15s ease;
+}
+.file-list__clear:hover {
+  color: var(--text-strong);
+  background: var(--border);
+}
+
+.file-list__items {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+}
+
+.file-list__empty {
+  padding: 2rem 1rem;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  border: 1px dashed var(--border);
+  border-radius: 12px;
+}
+.file-list__empty p {
+  margin: 0;
+}
